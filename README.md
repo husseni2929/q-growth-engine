@@ -1,5 +1,8 @@
-# Q | Growth Engine
+# Q | Growth Engine — Website
 
-Bilingual responsive static website for Q Growth Engine. No build step is required; GitHub Pages publishes `index.html` from the default branch using the workflow in `.github/workflows/pages.yml`.
+Single-file static website (HTML + CSS + JS, no build step).
 
-The language toggle switches between English and Arabic. Contact links use the supplied Riyadh phone numbers and WhatsApp contact.
+- Open `index.html` in a browser, or upload it to any static host (GitHub Pages: Settings -> Pages -> `main` / root).
+- Bilingual (English / Arabic) with a language toggle; responsive with a mobile menu.
+- Fonts (Montserrat, Cairo) load from Google Fonts.
+- The sign-up form sends the request through WhatsApp (+966 50 005 1679); search `966500051679` in `index.html` to change it.
